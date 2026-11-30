@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: 🎓 CS PhD Student | 🏫 UC Davis | 📨 boqizhao121 at gmail dot com
+subtitle: 🎓 CS Ph.D. Candidate | 🏫 UC Davis | 📨 boqizhao121 at gmail dot com
 
 profile:
   align: right
@@ -24,6 +24,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-**Welcome!** I am Boqi Zhao, a PhD student in _Computer Science_ at the University of California, Davis. I received my Master of Science in Computer Science from UC Davis in 2025, and later transferred to the CS PhD program in [DARE](https://faculty.engineering.ucdavis.edu/jzhang/research-group/) lab, advised by [Dr. Junshan Zhang](https://faculty.engineering.ucdavis.edu/jzhang/).  
+**Welcome!** I am Boqi Zhao, a Ph.D. candidate in _Computer Science_ at the University of California, Davis. I received my Master of Science in Computer Science from UC Davis in 2025, and later transferred to the CS PhD program in [DARE](https://faculty.engineering.ucdavis.edu/jzhang/research-group/) lab, advised by [Dr. Junshan Zhang](https://faculty.engineering.ucdavis.edu/jzhang/).  
 My research focuses on `robotics learning`, particularly in `reinforcement learning`, `imitation learning`, `world models`. I am dedicated to developing robotics systems with advanced generalization capabilities for complex, real-world tasks.
 I am always open to discussions and collaborations, feel free to contact me.

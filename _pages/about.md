@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: 🎓 CS Ph.D. Candidate | 🏫 UC Davis | 📨 boqizhao121 at gmail dot com
+subtitle: 🎓 CS Ph.D. Candidate | 🏫 UC Davis | 📨 boqzhao@ucdavis.edu
 
 profile:
   align: right
